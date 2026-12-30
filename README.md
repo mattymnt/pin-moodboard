@@ -83,6 +83,10 @@ No analytics, no accounts, no external servers. The extension reads the board yo
 - Pinterest's terms forbid automated data collection without permission. Use at your own risk: your account could be restricted.
 - Images belong to their authors. Downloading them does not give you the right to reuse or sell them.
 
+## Support
+
+The extension is free. If you find it useful, you can [buy me a coffee on Ko-fi](https://ko-fi.com/arkmattydev).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

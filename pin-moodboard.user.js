@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Pinterest Moodboard & Board Downloader
 // @namespace    https://github.com/ArKmatty/pin-moodboard
-// @version      1.7.0
+// @version      1.7.1
 // @description  Turn a Pinterest board into a moodboard, or download all its pins. Unofficial, not affiliated with Pinterest.
 // @match        https://*.pinterest.com/*
 // @match        https://*.pinterest.at/*
@@ -411,6 +411,14 @@ const doneNote = GM_info.downloadMode === 'browser' ? '' : ' (no folders: set Do
         item.addEventListener('click', () => close({ style, format }));
         menu.append(item);
       }
+      const tip = document.createElement('a');
+      tip.textContent = '☕ Support on Ko-fi';
+      tip.href = 'https://ko-fi.com/arkmattydev';
+      tip.target = '_blank';
+      tip.rel = 'noopener noreferrer';
+      tip.style.cssText =
+        'padding:8px 14px 4px;border-top:1px solid #ddd;margin-top:4px;color:#555;font:13px system-ui,sans-serif';
+      menu.append(tip);
       bar.append(menu);
       document.addEventListener('click', outside, true);
       document.addEventListener('keydown', escape, true);

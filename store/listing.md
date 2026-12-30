@@ -1,8 +1,10 @@
 # Chrome Web Store: testi da incollare
 
+**Pacchetto:** `store/pin-moodboard-1.7.1.zip`
+
 **Nome:** Pinterest Moodboard & Board Downloader
 **Nome di riserva (se rifiutato per il marchio):** Moodboard & Board Downloader for Pinterest
-**Categoria:** Tools (o Workflow & Planning) · **Lingua:** English
+**Categoria:** Workflow & Planning (Lavoro e pianificazione) · **Lingua:** English
 **Privacy policy URL:** https://github.com/mattymnt/pin-moodboard/blob/main/PRIVACY.md (dopo il push)
 
 ## Summary
@@ -19,6 +21,8 @@ DOWNLOAD BOARD
 Saves the pins to Downloads/Pinterest/<board name>/, in original resolution when available, including carousels, board sections and videos (MP4 when available).
 
 No account, no analytics, no external servers.
+
+Free. If you find it useful: https://ko-fi.com/arkmattydev
 
 Unofficial project, not affiliated with or endorsed by Pinterest. Pins belong to their authors: downloading them does not give you the right to reuse or sell them.
 

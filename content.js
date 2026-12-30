@@ -347,6 +347,14 @@
         item.addEventListener('click', () => close({ style, format }));
         menu.append(item);
       }
+      const tip = document.createElement('a');
+      tip.textContent = '☕ Support on Ko-fi';
+      tip.href = 'https://ko-fi.com/arkmattydev';
+      tip.target = '_blank';
+      tip.rel = 'noopener noreferrer';
+      tip.style.cssText =
+        'padding:8px 14px 4px;border-top:1px solid #ddd;margin-top:4px;color:#555;font:13px system-ui,sans-serif';
+      menu.append(tip);
       bar.append(menu);
       document.addEventListener('click', outside, true);
       document.addEventListener('keydown', escape, true);
