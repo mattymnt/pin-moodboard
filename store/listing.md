@@ -3,7 +3,7 @@
 **Nome:** Pinterest Moodboard & Board Downloader
 **Nome di riserva (se rifiutato per il marchio):** Moodboard & Board Downloader for Pinterest
 **Categoria:** Tools (o Workflow & Planning) · **Lingua:** English
-**Privacy policy URL:** https://github.com/ArKmatty/pin-moodboard/blob/main/PRIVACY.md (dopo il push)
+**Privacy policy URL:** https://github.com/mattymnt/pin-moodboard/blob/main/PRIVACY.md (dopo il push)
 
 ## Summary
 Turn a Pinterest board into a moodboard, or download all its pins. Unofficial, not affiliated with Pinterest.

@@ -10,6 +10,6 @@ The extension does not collect, sell or share any personal data. It has no analy
 
 The use of information received from the browser complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/), including the Limited Use requirements.
 
-Questions: [open an issue](https://github.com/ArKmatty/pin-moodboard/issues).
+Questions: [open an issue](https://github.com/mattymnt/pin-moodboard/issues).
 
 This project is unofficial and not affiliated with or endorsed by Pinterest.
