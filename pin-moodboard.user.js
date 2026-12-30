@@ -1,9 +1,29 @@
 // ==UserScript==
-// @name         Pin Moodboard
+// @name         Pinterest Moodboard & Board Downloader
 // @namespace    https://github.com/ArKmatty/pin-moodboard
-// @version      1.6.0
-// @description  Download every pin of a board in one click, in full resolution.
+// @version      1.7.0
+// @description  Turn a Pinterest board into a moodboard, or download all its pins. Unofficial, not affiliated with Pinterest.
 // @match        https://*.pinterest.com/*
+// @match        https://*.pinterest.at/*
+// @match        https://*.pinterest.ca/*
+// @match        https://*.pinterest.ch/*
+// @match        https://*.pinterest.cl/*
+// @match        https://*.pinterest.co.kr/*
+// @match        https://*.pinterest.co.nz/*
+// @match        https://*.pinterest.co.uk/*
+// @match        https://*.pinterest.com.au/*
+// @match        https://*.pinterest.com.mx/*
+// @match        https://*.pinterest.de/*
+// @match        https://*.pinterest.dk/*
+// @match        https://*.pinterest.es/*
+// @match        https://*.pinterest.fr/*
+// @match        https://*.pinterest.ie/*
+// @match        https://*.pinterest.it/*
+// @match        https://*.pinterest.jp/*
+// @match        https://*.pinterest.nz/*
+// @match        https://*.pinterest.ph/*
+// @match        https://*.pinterest.pt/*
+// @match        https://*.pinterest.se/*
 // @grant        GM_download
 // @grant        GM_xmlhttpRequest
 // @grant        GM_info

@@ -4,15 +4,15 @@ const fs = require('fs');
 const path = require('path');
 const read = (f) => fs.readFileSync(path.join(__dirname, f), 'utf8').replace(/\r\n/g, '\n');
 
-const { version } = JSON.parse(read('manifest.json'));
+const { version, name, description, content_scripts } = JSON.parse(read('manifest.json'));
 const RAW = 'https://raw.githubusercontent.com/ArKmatty/pin-moodboard/main/pin-moodboard.user.js';
 
 const header = `// ==UserScript==
-// @name         Pin Moodboard
+// @name         ${name}
 // @namespace    https://github.com/ArKmatty/pin-moodboard
 // @version      ${version}
-// @description  Download every pin of a board in one click, in full resolution.
-// @match        https://*.pinterest.com/*
+// @description  ${description}
+${content_scripts[0].matches.map((m) => `// @match        ${m}`).join('\n')}
 // @grant        GM_download
 // @grant        GM_xmlhttpRequest
 // @grant        GM_info

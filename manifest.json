@@ -1,13 +1,51 @@
 {
   "manifest_version": 3,
-  "name": "Pin Moodboard",
-  "version": "1.6.0",
-  "description": "Download every pin of a board in one click, in full resolution.",
-  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
-  "permissions": ["downloads"],
-  "host_permissions": ["https://i.pinimg.com/*", "https://v1.pinimg.com/*"],
-  "background": { "service_worker": "background.js" },
+  "name": "Pinterest Moodboard & Board Downloader",
+  "version": "1.7.0",
+  "description": "Turn a Pinterest board into a moodboard, or download all its pins. Unofficial, not affiliated with Pinterest.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://i.pinimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
-    { "matches": ["https://*.pinterest.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+    {
+      "matches": [
+        "https://*.pinterest.com/*",
+        "https://*.pinterest.at/*",
+        "https://*.pinterest.ca/*",
+        "https://*.pinterest.ch/*",
+        "https://*.pinterest.cl/*",
+        "https://*.pinterest.co.kr/*",
+        "https://*.pinterest.co.nz/*",
+        "https://*.pinterest.co.uk/*",
+        "https://*.pinterest.com.au/*",
+        "https://*.pinterest.com.mx/*",
+        "https://*.pinterest.de/*",
+        "https://*.pinterest.dk/*",
+        "https://*.pinterest.es/*",
+        "https://*.pinterest.fr/*",
+        "https://*.pinterest.ie/*",
+        "https://*.pinterest.it/*",
+        "https://*.pinterest.jp/*",
+        "https://*.pinterest.nz/*",
+        "https://*.pinterest.ph/*",
+        "https://*.pinterest.pt/*",
+        "https://*.pinterest.se/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
   ]
 }

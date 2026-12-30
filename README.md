@@ -1,6 +1,6 @@
 <img src="icons/icon128.png" width="72" alt="">
 
-# Pin Moodboard
+# Pinterest Moodboard & Board Downloader
 
 ![Manifest V3](https://img.shields.io/badge/manifest-v3-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -63,8 +63,8 @@ No analytics, no accounts, no external servers. The extension reads the board yo
 | Permission | Why |
 | --- | --- |
 | `downloads` | Save the files |
-| `i.pinimg.com`, `v1.pinimg.com` | Fetch images and videos |
-| Content script on `pinterest.com` | Show the button and read the board |
+| `i.pinimg.com` | Find the best image resolution |
+| Content script on Pinterest domains | Show the button and read the board |
 
 ## How it works
 
